@@ -1,0 +1,1 @@
+This is a basic recipe website created for The Odin Project. By finishing this project, i will show basic skills such as lists, links, images, and structuring a simple webpage.
